@@ -1,2 +1,2 @@
 :HL["/china-ipo-radar-web/_next/static/chunks/18bgn41nc0qb8.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"qrv5tZwg3XO_xpX3rYlpO"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"pGSEgQyn5X5B9Yo8uuW3s"}
